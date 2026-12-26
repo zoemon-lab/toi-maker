@@ -1,0 +1,27 @@
+{
+  "name": "トイメーカー｜自分で問題を作って友だちと解き合う",
+  "short_name": "トイメーカー",
+  "description": "問題集を作る：題・教科。問題の形：4択／穴うめ（［ ］で答えをかこむ）／○✕／並べかえ／記述（模範解答を書いて自分で採点）。レベル：覚える（〜とは何か）・わかる（なぜ〜か／ちがいは？）・使う（〜を使って求めよ）・考える（もし〜ならどうなるか",
+  "id": "/toi-maker/",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f6f8",
+  "theme_color": "#4f46e5",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
